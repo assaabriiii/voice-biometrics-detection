@@ -128,3 +128,7 @@ Operating points on `main15` (threshold from the validation fold, applied to the
 - x-vector is two to three times worse everywhere and is kept only as the baseline row; ECAPA-TDNN is the model to adapt.
 
 **Next (S4)**: Persian fine-tuning of ECAPA-TDNN on the speaker-disjoint pool (AAM-Softmax, noise / reverberation / codec augmentation), after screening the pool for duplicate identities of evaluation speakers.
+
+## 2026-12-27 — Final technical publication
+
+Published the Persian report and defense for the full laboratory evaluation, plus selected tables for speaker adaptation, spoof detection, fusion and timing. See the [release overview](../README.md). The earlier entries are the baseline record. Two false-rejection criteria were missed, and evaluation with live volunteers and an eight-core CPU remains outstanding.

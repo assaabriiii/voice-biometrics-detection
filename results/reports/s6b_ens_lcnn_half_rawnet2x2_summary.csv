@@ -1,0 +1,9 @@
+tag,hold,test,n_bona,n_spoof,eer,spoof_accept_at_val_thr,bona_reject_at_val_thr
+ens_lcnn_half_rawnet2x2,,all spoofs (orig) vs bona fide main15  [criterion 6],1800,3600,5.333333333333334,5.25,5.333333333333334
+ens_lcnn_half_rawnet2x2,,replay (orig) vs bona fide main15,1800,1200,8.569444444444443,12.583333333333332,5.333333333333334
+ens_lcnn_half_rawnet2x2,,replay over AMR-NB phone vs bona fide tel,600,1200,10.999999999999998,20.166666666666664,6.333333333333334
+ens_lcnn_half_rawnet2x2,,vc (orig) vs bona fide main15,1800,1200,4.000000000000002,3.0833333333333335,5.333333333333334
+ens_lcnn_half_rawnet2x2,,vc over AMR-NB phone vs bona fide tel,600,1200,10.666666666666668,24.5,6.333333333333334
+ens_lcnn_half_rawnet2x2,,tts (orig) vs bona fide main15,1800,1200,0.6666666666666689,0.08333333333333334,5.333333333333334
+ens_lcnn_half_rawnet2x2,,tts over AMR-NB phone vs bona fide tel,600,1200,5.000000000000003,2.75,6.333333333333334
+ens_lcnn_half_rawnet2x2,,all spoofs over AMR-NB phone vs bona fide tel,600,3600,9.138888888888891,15.805555555555555,6.333333333333334

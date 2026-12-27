@@ -1,11 +1,20 @@
-# Persian voice biometrics and spoof detection (MVP) — phase 1
+# Persian speaker verification and spoof detection
 
-Speaker verification for Persian speech over telephone-banking-like channels, with a liveness (anti-spoofing) module planned in later phases. This repository holds the code, protocol and results of phase 1: data preparation, the FA-EVAL-120 evaluation protocol, channel simulation and the zero-shot baselines.
+[گزارش فنی فارسی](release/Technical-Report-FA.pdf) · [ارائه فارسی](release/Defense-FA.pdf)
 
-- Plan, acceptance criteria and data substitutions: `docs/PROJECT_FLOW.md`
-- Progress log with all result tables: `docs/PROGRESS.md`
-- Current state: `docs/STATE.md`
-- Code: `vbd/` (`config`, `data`, `augment`, `metrics`, `sv`, `conditions`, `bootstrap`)
-- Protocol files: `data/protocols/`; result tables: `results/reports/`
+This repository publishes the final technical findings for stages S0–S9. The source snapshot covers the initial data protocol, channel simulation and pretrained baselines. The final reports and selected aggregate results document the later experiments. The complete internal implementation, models, audio, individual verification scores, administrative details and institutional documents are excluded from this public release.
 
-All code runs on Google Colab; data, models and audio stay on Google Drive and are not part of this repository.
+## Results and limitations
+
+FA-EVAL-120 uses five speaker-disjoint folds, 1,800 genuine and 41,400 impostor comparisons. The liveness experiment adds 3,600 simulated or generated spoofs. Thresholds were selected on validation folds. The study is text-independent and uses simulated telephone channels.
+
+| Measure | Observed | Evidence |
+|---|---:|---|
+| Speaker EER across the main conditions | 4.11% | [Speaker evaluation](results/reports/s4_stage2v2_ecapa_summary.csv) |
+| Speaker false rejection | 10.22%, above 10% | [Operating points](results/reports/s4_stage2v2_ecapa_operating_points.csv) |
+| Liveness EER | 5.33% | [Detector results](results/reports/s6b_ens_lcnn_half_rawnet2x2_summary.csv) |
+| Integrated FAR and FRR | 0.80% and 12.39%, FRR above 12% | [Fusion, row sa8](results/reports/s7_fusion_ens_lcnn_half_rawnet2x2.csv) |
+| Spoof acceptance | 8.44% original, 20.36% after AMR-NB | [Fusion](results/reports/s7_fusion_ens_lcnn_half_rawnet2x2.csv) |
+| Latency p95 | 1.22 seconds on two virtual CPUs | [200 requests](results/reports/s8_latency_final_cpu2core_1thread_ens_fft.csv) |
+
+The five-speaker demonstration used public samples. It does not establish live volunteer acceptance or production readiness. An eight-core benchmark and real telephone and replay trials remain outstanding. Use the PDF for stable Persian layout.
