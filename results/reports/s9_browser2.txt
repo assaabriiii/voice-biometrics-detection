@@ -1,0 +1,9 @@
+enrol ثبت موفق
+inspect آماده آزمون
+check پذیرش
+check پذیرش
+check رد درخواست
+check رد درخواست
+check رد درخواست
+check رد درخواست
+Browser PASS

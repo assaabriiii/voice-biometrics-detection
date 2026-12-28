@@ -1,0 +1,53 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آزمایشگاه احراز هویت صوتی</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f7;color:#152d42;font:16px/1.9 Tahoma,Arial,sans-serif}
+main{max-width:940px;margin:auto;padding:24px}header{background:#102e46;color:white;padding:22px 28px;border-radius:20px}
+h1,h2,p{margin:4px 0}h1{font-size:25px}h2{font-size:18px}small{color:#8de6da}
+section,article{background:white;border-radius:18px;padding:20px;margin-top:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+button,select{font:inherit;padding:8px 14px;border:1px solid #c5d5df;border-radius:10px;background:white;color:#133950;margin:5px 0;cursor:pointer;width:100%}
+button{background:#086960;color:white;border:0}button:disabled{opacity:.5}#verdict{font-size:23px;font-weight:bold}
+output{display:block;color:#09685e}bdi{font-family:monospace}meter{width:100%}#rows{overflow-wrap:anywhere}
+@media(max-width:620px){.grid{display:block}main{padding:10px}}
+</style><main><header><small>نمونه آزمایشگاهی  /  داده‌های عمومی فارسی</small>
+<h1>احراز هویت صوتی و تشخیص جعل</h1>
+<p>پذیرش فقط زمانی انجام می‌شود که امتیاز هویت و امتیاز زنده‌بودن هر دو به آستانه برسند.</p></header>
+<div class="grid"><section><h2>۱. ثبت نمونه صوتی</h2>
+<label>شناسه گوینده<select id="who">OPTIONS</select></label>
+<button id="enrol">ثبت سه نمونه مرجع</button>
+<h2>۲. آزمون هویت</h2><label>نوع ورودی<select id="kind">
+<option value="test0">صدای واقعی</option><option value="test3">تماس شبیه‌سازی‌شده G.711</option>
+<option value="other">گوینده دیگر</option><option value="replay">بازپخش شبیه‌سازی‌شده</option>
+<option value="vc_knn">تبدیل صدا</option><option value="tts_mms_knn">گفتار مصنوعی</option></select></label>
+<button id="check">بررسی هویت و زنده‌بودن</button></section>
+<section aria-live="polite"><h2>نتیجه درخواست</h2><output id="verdict">در انتظار ثبت نمونه</output><div id="info"></div></section></div>
+<article><h2>حافظه موقت این جلسه</h2><p>برای هر شناسه فقط بردار رمزگذاری‌شده و مشخصات ثبت نگهداری می‌شود. فایل صوتی در پایگاه داده ذخیره نمی‌شود.</p>
+<button id="inspect">بررسی رکوردها</button><div id="rows"></div></article></main>
+<script>
+const $=id=>document.getElementById(id),token=location.hash.slice(1);
+const msg={'unknown user':'ابتدا گوینده را ثبت کنید','speaker mismatch':'عدم تطابق هویت','liveness check failed':'رد در آزمون زنده‌بودن',ok:'هر دو آزمون موفق بودند'};
+function clearResult(){$('info').innerText='';$('verdict').innerText='آماده آزمون'}
+$('who').onchange=$('kind').onchange=clearResult;
+async function run(action){
+ const s=$('who').value,opts=Array.from($('who').options,o=>o.value);
+ let c=$('kind').value;
+ if(c==='other')c=opts[(opts.indexOf(s)+1)%opts.length];
+ let storage=action==='inspect';
+ document.querySelectorAll('button,select').forEach(x=>x.disabled=true);
+ clearResult();$('verdict').innerText='در حال پردازش…';
+ try{
+ let r=await fetch(storage?'storage':'sample/'+s+'/'+(action==='enrol'?'enrol':c),{method:storage?'GET':'POST',headers:{'x-demo-token':token}});
+ if(!r.ok)throw Error();
+ let a=await r.json();
+ if(storage){$('rows').innerText=a.map(x=>x.user+' • '+x.dimension+' بُعد • '+x.size+' بایت • '+(x.encrypted?'رمزگذاری شده':'رمزگذاری نشده')).join('\n')||'بدون رکورد';clearResult()}
+ else if(action==='enrol'){$('verdict').innerText='ثبت موفق';$('info').innerText=s+' • '+a.n_utts+' نمونه';$('rows').innerText=''}
+ else{
+ $('verdict').innerText=a.decision==='accept'?'پذیرش':'رد درخواست';
+ $('info').innerText=[s,msg[a.reason],...(a.sv_score===null?[]:['امتیاز هویت و آستانه','\u200e'+a.sv_score.toFixed(3)+' / '+a.sv_threshold.toFixed(3),'امتیاز زنده‌بودن و آستانه','\u200e'+a.live_score.toFixed(3)+' / '+a.live_threshold.toFixed(3)]),'زمان پردازش مدل: '+Math.round(a.ms)+' میلی‌ثانیه'].join('\n')
+ }
+ }catch{$('verdict').innerText='اتصال برقرار نشد. صفحه را از دفترچه کولب باز کنید.'}
+ finally{document.querySelectorAll('button,select').forEach(x=>x.disabled=false)}
+}
+for(const id of ['enrol','check','inspect'])$(id).onclick=()=>run(id);
+fetch('storage',{headers:{'x-demo-token':token}}).then(r=>{if(r.ok)parent.postMessage('vbd-auth','*')});</script></html>

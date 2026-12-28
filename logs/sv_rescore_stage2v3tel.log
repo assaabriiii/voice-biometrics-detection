@@ -1,0 +1,30 @@
+Could not parse CUDA device string 'cuda': not enough values to unpack (expected 2, got 1). Falling back to device 0.
+conditions ready 5400
+[W1129 21:21:41.952467697 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 417333248 bytes (free: 163381248, total: 15637086208).
+[W1129 21:21:48.687702070 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 486539264 bytes (free: 41746432, total: 15637086208).
+[W1129 21:21:55.893697630 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 545259520 bytes (free: 129826816, total: 15637086208).
+[W1129 21:21:59.942566059 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 585105408 bytes (free: 511508480, total: 15637086208).
+[W1129 21:22:03.527739280 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 627048448 bytes (free: 106758144, total: 15637086208).
+[W1129 21:22:08.547654331 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 681574400 bytes (free: 312279040, total: 15637086208).
+[W1129 21:22:11.440397017 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 734003200 bytes (free: 683474944, total: 15637086208).
+[W1129 21:22:14.597473656 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 796917760 bytes (free: 127729664, total: 15637086208).
+[W1129 21:22:17.692849069 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 893386752 bytes (free: 433913856, total: 15637086208).
+[W1129 21:22:20.273614516 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1004535808 bytes (free: 888995840, total: 15637086208).
+[W1129 21:22:23.528655855 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1262485504 bytes (free: 77398016, total: 15637086208).
+   cond  n_tar  n_non  eer  ci_lo  ci_hi  fold_mean  fold_std
+ amr_nb    600  13800 4.83   3.52   6.52       4.83      0.33
+  clean    600  13800 2.32   1.68   3.33       2.38      0.66
+  g711a    600  13800 4.50   3.34   5.75       4.63      0.38
+ gsm_fr    600  13800 5.83   4.25   7.00       5.69      0.82
+ main15   1800  41400 4.11   3.00   5.11       4.06      0.83
+  noisy    600  13800 3.50   2.50   4.92       3.55      0.78
+opus_nb    600  13800 4.83   3.67   5.83       4.80      0.25
+  snr10    600  13800 3.64   2.67   4.67       3.65      0.67
+    tel    600  13800 6.00   4.50   8.03       5.93      1.30
+   ti5s    600  13800 2.00   1.17   2.69       1.85      0.59
+ target_far  far   frr  far_fold_std  frr_fold_std
+        0.8 0.80 11.06          0.14          1.96
+        0.1 0.11 24.56          0.08          1.48
+spoofs 3600
+median sv as generated / over phone: {'replay': 0.46, 'tts': 0.458, 'vc': 0.464}
+SV_RESCORE_DONE

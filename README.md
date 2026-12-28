@@ -2,7 +2,7 @@
 
 [گزارش فنی فارسی](release/Technical-Report-FA.pdf) · [ارائه فارسی](release/Defense-FA.pdf)
 
-This repository publishes the final technical findings for stages S0–S9. The source snapshot covers the initial data protocol, channel simulation and pretrained baselines. The final reports and selected aggregate results document the later experiments. The complete internal implementation, models, audio, individual verification scores, administrative details and institutional documents are excluded from this public release.
+This repository contains the S0–S9 research implementation, demo, training logs, evaluation tables and public PDF reports. See the [demo instructions](docs/DEMO.md), [reproduction guide](docs/REPRODUCE.md) and [evaluation report](docs/EVALUATION_REPORT.md). Running the demo requires the project assets and trained checkpoints on Drive. Models, audio, private trial scores, editable Office files and institutional templates are excluded.
 
 ## Results and limitations
 

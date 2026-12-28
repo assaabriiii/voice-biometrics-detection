@@ -1,0 +1,17 @@
+20:37:57 pip packages installed
+20:38:10 extracted common voice train
+20:38:19 extracted common voice dev
+20:38:27 extracted common voice test
+20:38:44 extracted common voice other
+20:39:51 extracted RIRS_NOISES
+20:44:37 extracted MUSAN
+20:44:40 static ffmpeg ready
+20:44:46 cache pool: 0/24356
+20:45:10 cache pool: 5000/24356
+20:45:31 cache pool: 10000/24356
+20:45:50 cache pool: 15000/24356
+20:46:11 cache pool: 20000/24356
+20:46:32 pool audio cache built
+20:46:32 BOOTSTRAP_DONE
+restored from Drive /content/work/cache/pool_amr_nb.i16
+restored from Drive /content/work/cache/pool_gsm_fr.i16

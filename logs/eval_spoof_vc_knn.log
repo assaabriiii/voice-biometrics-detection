@@ -1,0 +1,8 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Could not parse CUDA device string 'cuda': not enough values to unpack (expected 2, got 1). Falling back to device 0.
+[W1129 14:40:29.811214449 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 656408576 bytes (free: 549257216, total: 15637086208).
+14:40:47 SV pooled threshold 0.292 | genuine clean median 0.562 accept 94.0% | impostor median 0.004
+   set system    n  sv_cos_median  sv_accept_pct  lcnn_eer  lcnn_spoof_accept_at_asv_thr  lcnn_pass_both_pct  rawnet2_eer  rawnet2_spoof_accept_at_asv_thr  rawnet2_pass_both_pct
+vc_knn vc_knn 1200           0.47          89.33     35.67                          71.0               63.42         58.0                            86.75                  77.33
+vc_knn    all 1200           0.47          89.33     35.67                          71.0               63.42         58.0                            86.75                  77.33
+14:41:04 EVAL_SPOOF_DONE

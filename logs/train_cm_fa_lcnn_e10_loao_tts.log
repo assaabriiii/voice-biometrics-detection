@@ -1,0 +1,86 @@
+{"event": "prep", "msg": "bona fide test conditions 5400", "t": "16:27:58"}
+{"event": "prep", "msg": "clips 7019 {'bonafide': 3419, 'replay': 1200, 'vc': 1200, 'tts': 1200}", "t": "16:28:02"}
+{"event": "prep", "msg": "codec copy amr_nb", "t": "16:28:06"}
+{"event": "prep", "msg": "codec copy gsm_fr", "t": "16:28:10"}
+{"event": "init", "rot": 0, "val_eer": 45.486111111111114, "n_train": 3476, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_tts", "hold": "tts", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr"}, "t": "16:28:19"}
+{"event": "epoch", "rot": 0, "epoch": 0, "loss": 1.0035065434597157, "val_eer": 18.09027777777778, "sec": 17, "t": "16:28:36"}
+{"event": "epoch", "rot": 0, "epoch": 1, "loss": 0.48642873101764256, "val_eer": 13.923611111111109, "sec": 15, "t": "16:28:51"}
+{"event": "epoch", "rot": 0, "epoch": 2, "loss": 0.4055375004256213, "val_eer": 13.576388888888886, "sec": 15, "t": "16:29:06"}
+{"event": "epoch", "rot": 0, "epoch": 3, "loss": 0.3634495177754649, "val_eer": 15.243055555555557, "sec": 16, "t": "16:29:22"}
+{"event": "epoch", "rot": 0, "epoch": 4, "loss": 0.3484025009804302, "val_eer": 12.847222222222221, "sec": 15, "t": "16:29:37"}
+{"event": "epoch", "rot": 0, "epoch": 5, "loss": 0.34444057527515626, "val_eer": 11.423611111111112, "sec": 15, "t": "16:29:52"}
+{"event": "epoch", "rot": 0, "epoch": 6, "loss": 0.34809685636449744, "val_eer": 11.423611111111112, "sec": 15, "t": "16:30:07"}
+{"event": "epoch", "rot": 0, "epoch": 7, "loss": 0.3194420610864957, "val_eer": 11.423611111111112, "sec": 15, "t": "16:30:22"}
+{"event": "epoch", "rot": 0, "epoch": 8, "loss": 0.31743796528489504, "val_eer": 11.909722222222225, "sec": 15, "t": "16:30:37"}
+{"event": "epoch", "rot": 0, "epoch": 9, "loss": 0.3019688223247175, "val_eer": 11.423611111111112, "sec": 15, "t": "16:30:52"}
+{"event": "rot_done", "rot": 0, "best_epoch": 5, "val_eer": 11.423611111111112, "thr": -0.7138671875, "t": "16:30:55"}
+{"event": "init", "rot": 1, "val_eer": 50.34722222222222, "n_train": 3495, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_tts", "hold": "tts", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr"}, "t": "16:30:56"}
+/content/drive/MyDrive/voice-biometrics-detection/vbd/train_cm_fa.py:144: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  nn.utils.clip_grad_norm_(model.parameters(), 5.0); scaler.step(opt); scaler.update(); sched.step(); ls.append(loss.item())
+{"event": "epoch", "rot": 1, "epoch": 0, "loss": 0.9383187249854759, "val_eer": 15.833333333333332, "sec": 15, "t": "16:31:11"}
+{"event": "epoch", "rot": 1, "epoch": 1, "loss": 0.4725295537047916, "val_eer": 12.847222222222221, "sec": 16, "t": "16:31:27"}
+{"event": "epoch", "rot": 1, "epoch": 2, "loss": 0.39450440141889787, "val_eer": 11.076388888888891, "sec": 15, "t": "16:31:42"}
+{"event": "epoch", "rot": 1, "epoch": 3, "loss": 0.39329068583470805, "val_eer": 12.5, "sec": 15, "t": "16:31:57"}
+{"event": "epoch", "rot": 1, "epoch": 4, "loss": 0.3477179432908694, "val_eer": 10.83333333333333, "sec": 15, "t": "16:32:11"}
+{"event": "epoch", "rot": 1, "epoch": 5, "loss": 0.3315040378106965, "val_eer": 10.243055555555554, "sec": 15, "t": "16:32:26"}
+{"event": "epoch", "rot": 1, "epoch": 6, "loss": 0.34412273323094406, "val_eer": 10.83333333333333, "sec": 15, "t": "16:32:41"}
+{"event": "epoch", "rot": 1, "epoch": 7, "loss": 0.30166804790496826, "val_eer": 10.243055555555554, "sec": 14, "t": "16:32:56"}
+{"event": "epoch", "rot": 1, "epoch": 8, "loss": 0.29802360771982755, "val_eer": 9.756944444444443, "sec": 14, "t": "16:33:10"}
+{"event": "epoch", "rot": 1, "epoch": 9, "loss": 0.29967313673761153, "val_eer": 10.0, "sec": 15, "t": "16:33:25"}
+{"event": "rot_done", "rot": 1, "best_epoch": 8, "val_eer": 9.756944444444443, "thr": -0.3277587890625, "t": "16:33:27"}
+{"event": "init", "rot": 2, "val_eer": 45.24305555555556, "n_train": 3520, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_tts", "hold": "tts", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr"}, "t": "16:33:29"}
+{"event": "epoch", "rot": 2, "epoch": 0, "loss": 0.9335951382463629, "val_eer": 16.423611111111107, "sec": 15, "t": "16:33:44"}
+{"event": "epoch", "rot": 2, "epoch": 1, "loss": 0.47862688194621694, "val_eer": 12.152777777777779, "sec": 15, "t": "16:33:59"}
+{"event": "epoch", "rot": 2, "epoch": 2, "loss": 0.4182623207569122, "val_eer": 11.423611111111112, "sec": 15, "t": "16:34:14"}
+{"event": "epoch", "rot": 2, "epoch": 3, "loss": 0.3878024480559609, "val_eer": 10.590277777777777, "sec": 15, "t": "16:34:29"}
+{"event": "epoch", "rot": 2, "epoch": 4, "loss": 0.36044570099223744, "val_eer": 11.909722222222225, "sec": 15, "t": "16:34:44"}
+{"event": "epoch", "rot": 2, "epoch": 5, "loss": 0.33620144643566824, "val_eer": 11.319444444444446, "sec": 15, "t": "16:34:59"}
+{"event": "epoch", "rot": 2, "epoch": 6, "loss": 0.32972182143818246, "val_eer": 9.51388888888889, "sec": 15, "t": "16:35:14"}
+{"event": "epoch", "rot": 2, "epoch": 7, "loss": 0.3031141909686002, "val_eer": 8.923611111111112, "sec": 15, "t": "16:35:29"}
+{"event": "epoch", "rot": 2, "epoch": 8, "loss": 0.31595042022791775, "val_eer": 8.923611111111112, "sec": 15, "t": "16:35:44"}
+{"event": "epoch", "rot": 2, "epoch": 9, "loss": 0.30697275264696644, "val_eer": 8.819444444444446, "sec": 15, "t": "16:35:58"}
+{"event": "rot_done", "rot": 2, "best_epoch": 9, "val_eer": 8.819444444444446, "thr": -0.14884376525878906, "t": "16:36:01"}
+{"event": "init", "rot": 3, "val_eer": 45.24305555555556, "n_train": 3485, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_tts", "hold": "tts", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr"}, "t": "16:36:03"}
+{"event": "epoch", "rot": 3, "epoch": 0, "loss": 0.9781182275878059, "val_eer": 15.243055555555557, "sec": 15, "t": "16:36:17"}
+{"event": "epoch", "rot": 3, "epoch": 1, "loss": 0.47060675808676966, "val_eer": 10.590277777777777, "sec": 15, "t": "16:36:32"}
+{"event": "epoch", "rot": 3, "epoch": 2, "loss": 0.4205530931552251, "val_eer": 10.0, "sec": 15, "t": "16:36:47"}
+{"event": "epoch", "rot": 3, "epoch": 3, "loss": 0.39579912909755, "val_eer": 10.83333333333333, "sec": 14, "t": "16:37:01"}
+{"event": "epoch", "rot": 3, "epoch": 4, "loss": 0.36640615733685317, "val_eer": 7.256944444444442, "sec": 14, "t": "16:37:16"}
+{"event": "epoch", "rot": 3, "epoch": 5, "loss": 0.34039514787771086, "val_eer": 6.666666666666665, "sec": 15, "t": "16:37:30"}
+{"event": "epoch", "rot": 3, "epoch": 6, "loss": 0.33567729205996905, "val_eer": 7.743055555555553, "sec": 14, "t": "16:37:45"}
+{"event": "epoch", "rot": 3, "epoch": 7, "loss": 0.3391141825252109, "val_eer": 7.499999999999998, "sec": 14, "t": "16:37:59"}
+{"event": "epoch", "rot": 3, "epoch": 8, "loss": 0.32781003498368794, "val_eer": 6.909722222222221, "sec": 14, "t": "16:38:14"}
+{"event": "epoch", "rot": 3, "epoch": 9, "loss": 0.3104310032946092, "val_eer": 6.666666666666665, "sec": 15, "t": "16:38:28"}
+{"event": "rot_done", "rot": 3, "best_epoch": 5, "val_eer": 6.666666666666665, "thr": -1.010986328125, "t": "16:38:31"}
+{"event": "init", "rot": 4, "val_eer": 44.166666666666664, "n_train": 3481, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_tts", "hold": "tts", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr"}, "t": "16:38:32"}
+{"event": "epoch", "rot": 4, "epoch": 0, "loss": 0.9898515845890399, "val_eer": 16.666666666666664, "sec": 15, "t": "16:38:47"}
+{"event": "epoch", "rot": 4, "epoch": 1, "loss": 0.5000226006463722, "val_eer": 13.090277777777775, "sec": 15, "t": "16:39:02"}
+{"event": "epoch", "rot": 4, "epoch": 2, "loss": 0.43398087940834185, "val_eer": 11.076388888888891, "sec": 15, "t": "16:39:16"}
+{"event": "epoch", "rot": 4, "epoch": 3, "loss": 0.41115877197848427, "val_eer": 9.166666666666668, "sec": 14, "t": "16:39:31"}
+{"event": "epoch", "rot": 4, "epoch": 4, "loss": 0.3784285968652478, "val_eer": 10.590277777777777, "sec": 15, "t": "16:39:46"}
+{"event": "epoch", "rot": 4, "epoch": 5, "loss": 0.3372680335133164, "val_eer": 9.51388888888889, "sec": 15, "t": "16:40:01"}
+{"event": "epoch", "rot": 4, "epoch": 6, "loss": 0.35556246947359155, "val_eer": 10.34722222222222, "sec": 15, "t": "16:40:15"}
+{"event": "epoch", "rot": 4, "epoch": 7, "loss": 0.33620158306978365, "val_eer": 9.166666666666668, "sec": 15, "t": "16:40:30"}
+{"event": "epoch", "rot": 4, "epoch": 8, "loss": 0.3301183548238542, "val_eer": 9.166666666666668, "sec": 15, "t": "16:40:45"}
+{"event": "epoch", "rot": 4, "epoch": 9, "loss": 0.3248673876126607, "val_eer": 9.166666666666668, "sec": 14, "t": "16:40:59"}
+{"event": "rot_done", "rot": 4, "best_epoch": 3, "val_eer": 9.166666666666668, "thr": -1.29296875, "t": "16:41:02"}
+              tag hold                                                 test  n_bona  n_spoof   eer  spoof_accept_at_val_thr  bona_reject_at_val_thr
+lcnn_e10_loao_tts  tts all spoofs (orig) vs bona fide main15  [criterion 6]    1800     3600  8.22                     6.64                   10.11
+lcnn_e10_loao_tts  tts                    replay (orig) vs bona fide main15    1800     1200 13.40                    16.75                   10.11
+lcnn_e10_loao_tts  tts            replay over AMR-NB phone vs bona fide tel     600     1200 17.00                    24.75                   12.50
+lcnn_e10_loao_tts  tts                        vc (orig) vs bona fide main15    1800     1200  4.83                     2.58                   10.11
+lcnn_e10_loao_tts  tts                vc over AMR-NB phone vs bona fide tel     600     1200 17.21                    26.00                   12.50
+lcnn_e10_loao_tts  tts                       tts (orig) vs bona fide main15    1800     1200  2.93                     0.58                   10.11
+lcnn_e10_loao_tts  tts               tts over AMR-NB phone vs bona fide tel     600     1200 15.83                    19.58                   12.50
+lcnn_e10_loao_tts  tts        all spoofs over AMR-NB phone vs bona fide tel     600     3600 17.00                    23.44                   12.50
+   cond     n  bona_reject_pct
+ amr_nb 600.0             9.83
+  clean 600.0             4.33
+  g711a 600.0            29.83
+ gsm_fr 600.0            22.00
+  noisy 600.0            13.50
+opus_nb 600.0            11.67
+  snr10 600.0            13.83
+    tel 600.0            12.50
+   ti5s 600.0             4.33
+{"event": "done", "t": "16:41:02"}

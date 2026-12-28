@@ -1,0 +1,30 @@
+Using cache found in /root/.cache/torch/hub/bshall_knn-vc_master
+/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Removing weight norm...
+[HiFiGAN] Generator loaded with 16,523,393 parameters.
+WavLM-Large loaded with 315,453,120 parameters.
+14:11:50 knn-vc loaded on cuda
+/usr/local/lib/python3.13/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading weights:   0%|          | 0/762 [00:00<?, ?it/s]Loading weights: 100%|██████████| 762/762 [00:00<00:00, 17894.67it/s]
+14:11:58 mms loaded
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/drive/MyDrive/voice-biometrics-detection/vbd/spoof_gen.py", line 106, in <module>
+    main(sys.argv[1:] or ["vc_knn", "tts_mms_knn"])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/voice-biometrics-detection/vbd/spoof_gen.py", line 94, in main
+    y = convert(x, matching); save(y, f"{out}/{f}")
+                              ~~~~^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/voice-biometrics-detection/vbd/spoof_gen.py", line 24, in save
+    tmp = f"{TMP}/out.flac"; sf.write(tmp, y, C.SR, subtype="PCM_16")
+                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/soundfile.py", line 378, in write
+    f.write(data)
+    ~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/soundfile.py", line 1090, in write
+    assert written == len(data)
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError

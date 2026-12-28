@@ -1,0 +1,120 @@
+{"event": "prep", "msg": "bona fide test conditions 5400", "t": "21:28:25"}
+{"event": "prep", "msg": "clips 7019 {'bonafide': 3419, 'replay': 1200, 'vc': 1200, 'tts': 1200}", "t": "21:29:01"}
+{"event": "prep", "msg": "codec copy amr_nb", "t": "21:36:56"}
+{"event": "prep", "msg": "codec copy g711a", "t": "21:38:42"}
+{"event": "prep", "msg": "codec copy gsm_fr", "t": "21:43:06"}
+{"event": "init", "rot": 0, "val_eer": 44.72222222222222, "n_train": 4196, "args": {"model": "rawnet2", "tag": "rawnet2_e15_g711_s2", "hold": null, "epochs": 15, "bs": 32, "lr": 0.0001, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr,g711a", "seed": 2}, "t": "21:43:20"}
+/content/drive/.shortcut-targets-by-id/1E9OFUy9jc2f7aZmIXq1wxl5bPPnVXLgq/voice-biometrics-detection/vbd/train_cm_fa.py:144: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  nn.utils.clip_grad_norm_(model.parameters(), 5.0); scaler.step(opt); scaler.update(); sched.step(); ls.append(loss.item())
+{"event": "epoch", "rot": 0, "epoch": 0, "loss": 0.6405808156683245, "val_eer": 21.38888888888889, "sec": 26, "t": "21:43:46"}
+{"event": "epoch", "rot": 0, "epoch": 1, "loss": 0.339040874013009, "val_eer": 18.055555555555557, "sec": 24, "t": "21:44:11"}
+{"event": "epoch", "rot": 0, "epoch": 2, "loss": 0.31034039882303194, "val_eer": 16.180555555555554, "sec": 32, "t": "21:44:47"}
+{"event": "epoch", "rot": 0, "epoch": 3, "loss": 0.2999528610069333, "val_eer": 16.180555555555554, "sec": 24, "t": "21:45:14"}
+{"event": "epoch", "rot": 0, "epoch": 4, "loss": 0.2738684345292681, "val_eer": 15.277777777777779, "sec": 29, "t": "21:45:43"}
+{"event": "epoch", "rot": 0, "epoch": 5, "loss": 0.23929485337424825, "val_eer": 14.722222222222225, "sec": 24, "t": "21:46:12"}
+{"event": "epoch", "rot": 0, "epoch": 6, "loss": 0.22767634126748748, "val_eer": 12.5, "sec": 34, "t": "21:46:52"}
+{"event": "epoch", "rot": 0, "epoch": 7, "loss": 0.204908620509255, "val_eer": 13.95833333333333, "sec": 25, "t": "21:47:20"}
+{"event": "epoch", "rot": 0, "epoch": 8, "loss": 0.18925082293971804, "val_eer": 15.833333333333332, "sec": 28, "t": "21:47:49"}
+{"event": "epoch", "rot": 0, "epoch": 9, "loss": 0.17378083098935718, "val_eer": 13.888888888888888, "sec": 24, "t": "21:48:13"}
+{"event": "epoch", "rot": 0, "epoch": 10, "loss": 0.18279930821243134, "val_eer": 13.124999999999998, "sec": 23, "t": "21:48:38"}
+{"event": "epoch", "rot": 0, "epoch": 11, "loss": 0.16230016688012894, "val_eer": 12.777777777777777, "sec": 29, "t": "21:49:08"}
+{"event": "epoch", "rot": 0, "epoch": 12, "loss": 0.15440950458798244, "val_eer": 13.33333333333333, "sec": 24, "t": "21:49:32"}
+{"event": "epoch", "rot": 0, "epoch": 13, "loss": 0.14374741171095662, "val_eer": 12.847222222222221, "sec": 23, "t": "21:49:56"}
+{"event": "epoch", "rot": 0, "epoch": 14, "loss": 0.14578045833543057, "val_eer": 12.777777777777777, "sec": 29, "t": "21:50:25"}
+{"event": "rot_done", "rot": 0, "best_epoch": 6, "val_eer": 12.5, "thr": -0.716064453125, "t": "21:50:33"}
+{"event": "init", "rot": 1, "val_eer": 46.38888888888889, "n_train": 4215, "args": {"model": "rawnet2", "tag": "rawnet2_e15_g711_s2", "hold": null, "epochs": 15, "bs": 32, "lr": 0.0001, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr,g711a", "seed": 2}, "t": "21:50:37"}
+/content/drive/.shortcut-targets-by-id/1E9OFUy9jc2f7aZmIXq1wxl5bPPnVXLgq/voice-biometrics-detection/vbd/train_cm_fa.py:144: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  nn.utils.clip_grad_norm_(model.parameters(), 5.0); scaler.step(opt); scaler.update(); sched.step(); ls.append(loss.item())
+{"event": "epoch", "rot": 1, "epoch": 0, "loss": 0.6228624355929498, "val_eer": 18.61111111111111, "sec": 23, "t": "21:51:00"}
+{"event": "epoch", "rot": 1, "epoch": 1, "loss": 0.34271252559114046, "val_eer": 17.013888888888886, "sec": 30, "t": "21:51:31"}
+{"event": "epoch", "rot": 1, "epoch": 2, "loss": 0.303476735323895, "val_eer": 15.555555555555555, "sec": 25, "t": "21:51:58"}
+{"event": "epoch", "rot": 1, "epoch": 3, "loss": 0.2901792999442297, "val_eer": 13.95833333333333, "sec": 29, "t": "21:52:30"}
+{"event": "epoch", "rot": 1, "epoch": 4, "loss": 0.25015691571108256, "val_eer": 13.124999999999998, "sec": 25, "t": "21:52:56"}
+{"event": "epoch", "rot": 1, "epoch": 5, "loss": 0.22255810196618087, "val_eer": 13.055555555555554, "sec": 30, "t": "21:53:30"}
+{"event": "epoch", "rot": 1, "epoch": 6, "loss": 0.2157746424599913, "val_eer": 13.611111111111107, "sec": 25, "t": "21:53:56"}
+{"event": "epoch", "rot": 1, "epoch": 7, "loss": 0.1962034427027666, "val_eer": 12.569444444444445, "sec": 26, "t": "21:54:24"}
+{"event": "epoch", "rot": 1, "epoch": 8, "loss": 0.17912067569621648, "val_eer": 13.611111111111107, "sec": 26, "t": "21:54:52"}
+{"event": "epoch", "rot": 1, "epoch": 9, "loss": 0.16422950885905566, "val_eer": 10.069444444444443, "sec": 22, "t": "21:55:16"}
+{"event": "epoch", "rot": 1, "epoch": 10, "loss": 0.14706517716172998, "val_eer": 11.875000000000002, "sec": 32, "t": "21:55:50"}
+{"event": "epoch", "rot": 1, "epoch": 11, "loss": 0.15007615621194584, "val_eer": 11.38888888888889, "sec": 24, "t": "21:56:16"}
+{"event": "epoch", "rot": 1, "epoch": 12, "loss": 0.1456971076878769, "val_eer": 10.83333333333333, "sec": 28, "t": "21:56:44"}
+{"event": "epoch", "rot": 1, "epoch": 13, "loss": 0.1337381507206054, "val_eer": 10.555555555555554, "sec": 23, "t": "21:57:12"}
+{"event": "epoch", "rot": 1, "epoch": 14, "loss": 0.12796342243504433, "val_eer": 10.624999999999998, "sec": 23, "t": "21:57:37"}
+{"event": "rot_done", "rot": 1, "best_epoch": 9, "val_eer": 10.069444444444443, "thr": -1.42919921875, "t": "21:57:45"}
+{"event": "init", "rot": 2, "val_eer": 45.27777777777777, "n_train": 4240, "args": {"model": "rawnet2", "tag": "rawnet2_e15_g711_s2", "hold": null, "epochs": 15, "bs": 32, "lr": 0.0001, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr,g711a", "seed": 2}, "t": "21:57:49"}
+/content/drive/.shortcut-targets-by-id/1E9OFUy9jc2f7aZmIXq1wxl5bPPnVXLgq/voice-biometrics-detection/vbd/train_cm_fa.py:144: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  nn.utils.clip_grad_norm_(model.parameters(), 5.0); scaler.step(opt); scaler.update(); sched.step(); ls.append(loss.item())
+{"event": "epoch", "rot": 2, "epoch": 0, "loss": 0.6183862555207629, "val_eer": 16.11111111111111, "sec": 22, "t": "21:58:11"}
+{"event": "epoch", "rot": 2, "epoch": 1, "loss": 0.3638647503473542, "val_eer": 14.722222222222225, "sec": 25, "t": "21:58:43"}
+{"event": "epoch", "rot": 2, "epoch": 2, "loss": 0.3233237605203282, "val_eer": 16.11111111111111, "sec": 26, "t": "21:59:14"}
+{"event": "epoch", "rot": 2, "epoch": 3, "loss": 0.28200887775782385, "val_eer": 12.777777777777777, "sec": 23, "t": "21:59:37"}
+{"event": "epoch", "rot": 2, "epoch": 4, "loss": 0.2460427936166525, "val_eer": 11.111111111111112, "sec": 32, "t": "22:00:15"}
+{"event": "epoch", "rot": 2, "epoch": 5, "loss": 0.23862911935782793, "val_eer": 12.222222222222223, "sec": 24, "t": "22:00:45"}
+{"event": "epoch", "rot": 2, "epoch": 6, "loss": 0.20146400193599137, "val_eer": 9.722222222222221, "sec": 29, "t": "22:01:16"}
+{"event": "epoch", "rot": 2, "epoch": 7, "loss": 0.19603980157637235, "val_eer": 10.83333333333333, "sec": 24, "t": "22:01:42"}
+{"event": "epoch", "rot": 2, "epoch": 8, "loss": 0.18968561788400015, "val_eer": 10.0, "sec": 28, "t": "22:02:13"}
+{"event": "epoch", "rot": 2, "epoch": 9, "loss": 0.16346036923597707, "val_eer": 9.375, "sec": 24, "t": "22:02:37"}
+{"event": "epoch", "rot": 2, "epoch": 10, "loss": 0.16212679713851574, "val_eer": 10.83333333333333, "sec": 27, "t": "22:03:10"}
+{"event": "epoch", "rot": 2, "epoch": 11, "loss": 0.14757885884098482, "val_eer": 10.0, "sec": 25, "t": "22:03:36"}
+{"event": "epoch", "rot": 2, "epoch": 12, "loss": 0.1400303072860521, "val_eer": 9.444444444444445, "sec": 23, "t": "22:04:00"}
+{"event": "epoch", "rot": 2, "epoch": 13, "loss": 0.13404222573577004, "val_eer": 10.069444444444443, "sec": 30, "t": "22:04:30"}
+{"event": "epoch", "rot": 2, "epoch": 14, "loss": 0.1345241283010127, "val_eer": 10.34722222222222, "sec": 23, "t": "22:04:56"}
+{"event": "rot_done", "rot": 2, "best_epoch": 9, "val_eer": 9.375, "thr": 0.0474700927734375, "t": "22:05:06"}
+{"event": "init", "rot": 3, "val_eer": 46.38888888888889, "n_train": 4205, "args": {"model": "rawnet2", "tag": "rawnet2_e15_g711_s2", "hold": null, "epochs": 15, "bs": 32, "lr": 0.0001, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr,g711a", "seed": 2}, "t": "22:05:10"}
+/content/drive/.shortcut-targets-by-id/1E9OFUy9jc2f7aZmIXq1wxl5bPPnVXLgq/voice-biometrics-detection/vbd/train_cm_fa.py:144: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  nn.utils.clip_grad_norm_(model.parameters(), 5.0); scaler.step(opt); scaler.update(); sched.step(); ls.append(loss.item())
+{"event": "epoch", "rot": 3, "epoch": 0, "loss": 0.6220494679367269, "val_eer": 18.333333333333336, "sec": 28, "t": "22:05:38"}
+{"event": "epoch", "rot": 3, "epoch": 1, "loss": 0.37646609613003623, "val_eer": 17.222222222222225, "sec": 25, "t": "22:06:04"}
+{"event": "epoch", "rot": 3, "epoch": 2, "loss": 0.34443223783533083, "val_eer": 15.000000000000002, "sec": 33, "t": "22:06:39"}
+{"event": "epoch", "rot": 3, "epoch": 3, "loss": 0.31176282209521944, "val_eer": 12.5, "sec": 26, "t": "22:07:11"}
+{"event": "epoch", "rot": 3, "epoch": 4, "loss": 0.2796572420660776, "val_eer": 9.722222222222221, "sec": 31, "t": "22:07:44"}
+{"event": "epoch", "rot": 3, "epoch": 5, "loss": 0.2679340016409641, "val_eer": 11.111111111111112, "sec": 25, "t": "22:08:10"}
+{"event": "epoch", "rot": 3, "epoch": 6, "loss": 0.24564587108734, "val_eer": 10.277777777777777, "sec": 29, "t": "22:08:39"}
+{"event": "epoch", "rot": 3, "epoch": 7, "loss": 0.21404441113349135, "val_eer": 10.555555555555554, "sec": 23, "t": "22:09:03"}
+{"event": "epoch", "rot": 3, "epoch": 8, "loss": 0.20244281372154943, "val_eer": 10.069444444444443, "sec": 25, "t": "22:09:28"}
+{"event": "epoch", "rot": 3, "epoch": 9, "loss": 0.19554442986277223, "val_eer": 10.555555555555554, "sec": 29, "t": "22:09:58"}
+{"event": "epoch", "rot": 3, "epoch": 10, "loss": 0.18680017265199705, "val_eer": 10.624999999999998, "sec": 24, "t": "22:10:22"}
+{"event": "epoch", "rot": 3, "epoch": 11, "loss": 0.1662376769996099, "val_eer": 10.0, "sec": 29, "t": "22:10:51"}
+{"event": "epoch", "rot": 3, "epoch": 12, "loss": 0.16025447238321977, "val_eer": 9.166666666666668, "sec": 24, "t": "22:11:16"}
+{"event": "epoch", "rot": 3, "epoch": 13, "loss": 0.15495820319322684, "val_eer": 9.51388888888889, "sec": 25, "t": "22:11:45"}
+{"event": "epoch", "rot": 3, "epoch": 14, "loss": 0.1502891233375737, "val_eer": 10.0, "sec": 28, "t": "22:12:13"}
+{"event": "rot_done", "rot": 3, "best_epoch": 12, "val_eer": 9.166666666666668, "thr": 0.98291015625, "t": "22:12:21"}
+{"event": "init", "rot": 4, "val_eer": 44.44444444444444, "n_train": 4201, "args": {"model": "rawnet2", "tag": "rawnet2_e15_g711_s2", "hold": null, "epochs": 15, "bs": 32, "lr": 0.0001, "p_noise": 0.5, "codecs": "amr_nb,gsm_fr,g711a", "seed": 2}, "t": "22:12:25"}
+/content/drive/.shortcut-targets-by-id/1E9OFUy9jc2f7aZmIXq1wxl5bPPnVXLgq/voice-biometrics-detection/vbd/train_cm_fa.py:144: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  nn.utils.clip_grad_norm_(model.parameters(), 5.0); scaler.step(opt); scaler.update(); sched.step(); ls.append(loss.item())
+{"event": "epoch", "rot": 4, "epoch": 0, "loss": 0.683904116162817, "val_eer": 16.666666666666664, "sec": 27, "t": "22:12:52"}
+{"event": "epoch", "rot": 4, "epoch": 1, "loss": 0.3852611750591802, "val_eer": 13.680555555555552, "sec": 23, "t": "22:13:19"}
+{"event": "epoch", "rot": 4, "epoch": 2, "loss": 0.35699020235138085, "val_eer": 15.555555555555555, "sec": 29, "t": "22:13:54"}
+{"event": "epoch", "rot": 4, "epoch": 3, "loss": 0.3161437218539587, "val_eer": 12.222222222222223, "sec": 26, "t": "22:14:20"}
+{"event": "epoch", "rot": 4, "epoch": 4, "loss": 0.3044052520439825, "val_eer": 11.875000000000002, "sec": 24, "t": "22:14:50"}
+{"event": "epoch", "rot": 4, "epoch": 5, "loss": 0.2781275599512435, "val_eer": 14.444444444444446, "sec": 25, "t": "22:15:17"}
+{"event": "epoch", "rot": 4, "epoch": 6, "loss": 0.23594057935339804, "val_eer": 12.5, "sec": 23, "t": "22:15:40"}
+{"event": "epoch", "rot": 4, "epoch": 7, "loss": 0.20858082328816407, "val_eer": 12.222222222222223, "sec": 27, "t": "22:16:07"}
+{"event": "epoch", "rot": 4, "epoch": 8, "loss": 0.2019886406323382, "val_eer": 10.277777777777777, "sec": 24, "t": "22:16:31"}
+{"event": "epoch", "rot": 4, "epoch": 9, "loss": 0.18553314821524475, "val_eer": 11.111111111111112, "sec": 24, "t": "22:16:56"}
+{"event": "epoch", "rot": 4, "epoch": 10, "loss": 0.1714056492392116, "val_eer": 11.319444444444446, "sec": 29, "t": "22:17:26"}
+{"event": "epoch", "rot": 4, "epoch": 11, "loss": 0.17528455508233026, "val_eer": 9.722222222222221, "sec": 23, "t": "22:17:50"}
+{"event": "epoch", "rot": 4, "epoch": 12, "loss": 0.15779014514716527, "val_eer": 10.277777777777777, "sec": 30, "t": "22:18:24"}
+{"event": "epoch", "rot": 4, "epoch": 13, "loss": 0.1544590520864452, "val_eer": 10.0, "sec": 24, "t": "22:18:48"}
+{"event": "epoch", "rot": 4, "epoch": 14, "loss": 0.1536200968619749, "val_eer": 10.83333333333333, "sec": 25, "t": "22:19:13"}
+{"event": "rot_done", "rot": 4, "best_epoch": 11, "val_eer": 9.722222222222221, "thr": -0.776123046875, "t": "22:19:21"}
+                tag hold                                                 test  n_bona  n_spoof   eer  spoof_accept_at_val_thr  bona_reject_at_val_thr
+rawnet2_e15_g711_s2      all spoofs (orig) vs bona fide main15  [criterion 6]    1800     3600 11.56                    11.00                   11.44
+rawnet2_e15_g711_s2                         replay (orig) vs bona fide main15    1800     1200 12.60                    13.25                   11.44
+rawnet2_e15_g711_s2                 replay over AMR-NB phone vs bona fide tel     600     1200 13.67                    19.58                    7.67
+rawnet2_e15_g711_s2                             vc (orig) vs bona fide main15    1800     1200 14.50                    17.17                   11.44
+rawnet2_e15_g711_s2                     vc over AMR-NB phone vs bona fide tel     600     1200 17.17                    31.42                    7.67
+rawnet2_e15_g711_s2                            tts (orig) vs bona fide main15    1800     1200  6.00                     2.58                   11.44
+rawnet2_e15_g711_s2                    tts over AMR-NB phone vs bona fide tel     600     1200  8.67                     8.42                    7.67
+rawnet2_e15_g711_s2             all spoofs over AMR-NB phone vs bona fide tel     600     3600 13.69                    19.81                    7.67
+   cond     n  bona_reject_pct
+ amr_nb 600.0             7.83
+  clean 600.0            11.67
+  g711a 600.0            10.33
+ gsm_fr 600.0            12.83
+  noisy 600.0            15.00
+opus_nb 600.0            10.33
+  snr10 600.0            14.83
+    tel 600.0             7.67
+   ti5s 600.0            11.67
+{"event": "done", "t": "22:19:27"}

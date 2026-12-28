@@ -6,29 +6,10 @@ snr10      : clean clips + MUSAN noise/babble at exactly 10 dB
 gsm_fr, amr_nb, g711a, opus_nb : clean clips through band-limit + codec
 ti5s       : clean clips extended to >= 5 s by appending another clean clip of the same speaker
 Noise comes only from the MUSAN files reserved for evaluation (never used in training augmentation)."""
-import glob, os, pickle, numpy as np, pandas as pd, soundfile as sf
+import os, pickle, numpy as np, pandas as pd
 from concurrent.futures import ThreadPoolExecutor
 from . import config as C, augment as A, sv as SV, metrics as M
-
-
-def noise_files(split):
-    """MUSAN / RIR file lists. Every 5th file (sorted) is reserved for evaluation conditions; augmentation for training never sees it."""
-    out = {}
-    for cat, pat in [("noise", f"{C.WORK}/musan/noise/**/*.wav"), ("music", f"{C.WORK}/musan/music/**/*.wav"),
-                     ("speech", f"{C.WORK}/musan/speech/**/*.wav"), ("rir", f"{C.WORK}/RIRS_NOISES/simulated_rirs/**/*.wav")]:
-        fs = sorted(glob.glob(pat, recursive=True))
-        out[cat] = [f for i, f in enumerate(fs) if (i % 5 == 0) == (split == "eval")]
-    return out
-
-
-def read_segment(path, n, rng):
-    info = sf.info(path)
-    if info.frames <= n:
-        x, _ = sf.read(path, dtype="float32", always_2d=True)
-    else:
-        s = int(rng.integers(0, info.frames - n))
-        x, _ = sf.read(path, start=s, frames=n, dtype="float32", always_2d=True)
-    return x[:, 0]
+from .train_sv import noise_files, read_segment
 
 CODECS = ["gsm_fr", "amr_nb", "g711a", "opus_nb"]
 PKL = f"{C.WORK}/eval_conditions.pkl"
@@ -77,7 +58,7 @@ def build(utt, audio_root=C.CV_AUDIO, force=False):
     return items, out
 
 
-def evaluate(enc, utt, items, wavs, tag, save=True):
+def evaluate(enc, utt, items, wavs, tag, save=True, snorm=None):
     """Embed everything with `enc`, score all conditions, return (trials, summary, operating points)."""
     keys = list(wavs); E = SV.embed(enc, [wavs[k] for k in keys]); emb = dict(zip(keys, E))
     u = utt[utt.role == "enrol"].assign(key=lambda d: "enrol|" + d.path)

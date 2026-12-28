@@ -1,0 +1,7 @@
+Could not parse CUDA device string 'cuda': not enough values to unpack (expected 2, got 1). Falling back to device 0.
+[W1129 14:41:36.318710337 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 656408576 bytes (free: 549257216, total: 15637086208).
+14:41:53 SV pooled threshold 0.292 | genuine clean median 0.562 accept 94.0% | impostor median 0.004
+        set      system    n  sv_cos_median  sv_accept_pct  lcnn_eer  lcnn_spoof_accept_at_asv_thr  lcnn_pass_both_pct  rawnet2_eer  rawnet2_spoof_accept_at_asv_thr  rawnet2_pass_both_pct
+tts_mms_knn tts_mms_knn 1200           0.46           89.0     15.67                          32.5               28.33        26.17                            42.17                  37.42
+tts_mms_knn         all 1200           0.46           89.0     15.67                          32.5               28.33        26.17                            42.17                  37.42
+14:42:00 EVAL_SPOOF_DONE

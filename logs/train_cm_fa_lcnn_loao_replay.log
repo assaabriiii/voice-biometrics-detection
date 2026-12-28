@@ -1,0 +1,5 @@
+{"event": "prep", "msg": "bona fide test conditions 5400", "t": "15:28:47"}
+{"event": "prep", "msg": "clips 7019 {'bonafide': 3419, 'replay': 1200, 'vc': 1200, 'tts': 1200}", "t": "15:28:52"}
+{"event": "prep", "msg": "codec copy amr_nb", "t": "15:28:57"}
+{"event": "prep", "msg": "codec copy gsm_fr", "t": "15:29:02"}
+{"event": "init", "rot": 0, "val_eer": 29.756944444444443, "n_train": 3476, "t": "15:29:14"}

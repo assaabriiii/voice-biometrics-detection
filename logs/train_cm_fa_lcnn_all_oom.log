@@ -1,0 +1,3 @@
+{"event": "prep", "msg": "decoded 7019 {'bonafide': 3419, 'replay': 1200, 'vc': 1200, 'tts': 1200}", "t": "14:42:49"}
+{"event": "prep", "msg": "codec copies done", "t": "14:52:51"}
+Killed

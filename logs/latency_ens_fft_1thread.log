@@ -1,0 +1,12 @@
+  n  cpu_threads  model_load_s  p50_ms   p95_ms  mean_ms   max_ms  share_under_2s  accept_rate_genuine  accept_rate_impostor  accept_rate_spoof
+200            1           1.7 623.388 1218.569  702.248 3025.221           0.995                0.851                   0.0              0.076
+kind      reason
+genuine   liveness check failed     1
+          ok                       57
+          speaker mismatch          9
+impostor  liveness check failed     2
+          speaker mismatch         65
+spoof     liveness check failed    60
+          ok                        5
+          speaker mismatch          1
+LATENCY_DONE

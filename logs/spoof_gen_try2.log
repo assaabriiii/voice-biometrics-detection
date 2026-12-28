@@ -1,0 +1,128 @@
+Using cache found in /root/.cache/torch/hub/bshall_knn-vc_master
+/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Removing weight norm...
+[HiFiGAN] Generator loaded with 16,523,393 parameters.
+WavLM-Large loaded with 315,453,120 parameters.
+13:52:13 knn-vc loaded on cuda
+/usr/local/lib/python3.13/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading weights:   0%|          | 0/762 [00:00<?, ?it/s]Loading weights:  83%|████████▎ | 629/762 [00:00<00:00, 6288.76it/s]Loading weights: 100%|██████████| 762/762 [00:00<00:00, 5968.21it/s]
+13:52:21 mms loaded
+13:52:25 vc_knn speaker 6 / 120 clips 60 0.1 min
+13:52:27 vc_knn speaker 7 / 120 clips 70 0.1 min
+13:52:29 vc_knn speaker 8 / 120 clips 80 0.1 min
+13:52:31 vc_knn speaker 9 / 120 clips 90 0.2 min
+13:52:34 vc_knn speaker 10 / 120 clips 100 0.2 min
+13:52:36 vc_knn speaker 11 / 120 clips 110 0.2 min
+13:52:38 vc_knn speaker 12 / 120 clips 120 0.3 min
+13:52:39 vc_knn speaker 13 / 120 clips 130 0.3 min
+13:52:42 vc_knn speaker 14 / 120 clips 140 0.3 min
+13:52:44 vc_knn speaker 15 / 120 clips 150 0.4 min
+13:52:46 vc_knn speaker 16 / 120 clips 160 0.4 min
+13:52:48 vc_knn speaker 17 / 120 clips 170 0.4 min
+13:52:51 vc_knn speaker 18 / 120 clips 180 0.5 min
+13:52:53 vc_knn speaker 19 / 120 clips 190 0.5 min
+13:52:55 vc_knn speaker 20 / 120 clips 200 0.5 min
+13:52:57 vc_knn speaker 21 / 120 clips 210 0.6 min
+13:52:59 vc_knn speaker 22 / 120 clips 220 0.6 min
+13:53:01 vc_knn speaker 23 / 120 clips 230 0.7 min
+13:53:03 vc_knn speaker 24 / 120 clips 240 0.7 min
+13:53:05 vc_knn speaker 25 / 120 clips 250 0.7 min
+13:53:07 vc_knn speaker 26 / 120 clips 260 0.8 min
+13:53:09 vc_knn speaker 27 / 120 clips 270 0.8 min
+13:53:12 vc_knn speaker 28 / 120 clips 280 0.8 min
+13:53:14 vc_knn speaker 29 / 120 clips 290 0.9 min
+13:53:16 vc_knn speaker 30 / 120 clips 300 0.9 min
+13:53:18 vc_knn speaker 31 / 120 clips 310 0.9 min
+13:53:20 vc_knn speaker 32 / 120 clips 320 1.0 min
+13:53:22 vc_knn speaker 33 / 120 clips 330 1.0 min
+13:53:25 vc_knn speaker 34 / 120 clips 340 1.1 min
+13:53:27 vc_knn speaker 35 / 120 clips 350 1.1 min
+13:53:30 vc_knn speaker 36 / 120 clips 360 1.1 min
+13:53:32 vc_knn speaker 37 / 120 clips 370 1.2 min
+13:53:34 vc_knn speaker 38 / 120 clips 380 1.2 min
+13:53:35 vc_knn speaker 39 / 120 clips 390 1.2 min
+13:53:38 vc_knn speaker 40 / 120 clips 400 1.3 min
+13:53:40 vc_knn speaker 41 / 120 clips 410 1.3 min
+13:53:42 vc_knn speaker 42 / 120 clips 420 1.3 min
+13:53:45 vc_knn speaker 43 / 120 clips 430 1.4 min
+13:53:47 vc_knn speaker 44 / 120 clips 440 1.4 min
+13:53:49 vc_knn speaker 45 / 120 clips 450 1.5 min
+13:53:51 vc_knn speaker 46 / 120 clips 460 1.5 min
+13:53:55 vc_knn speaker 47 / 120 clips 470 1.6 min
+13:53:59 vc_knn speaker 48 / 120 clips 480 1.6 min
+13:54:02 vc_knn speaker 49 / 120 clips 490 1.7 min
+13:54:06 vc_knn speaker 50 / 120 clips 500 1.7 min
+13:54:11 vc_knn speaker 51 / 120 clips 510 1.8 min
+13:54:14 vc_knn speaker 52 / 120 clips 520 1.9 min
+13:54:17 vc_knn speaker 53 / 120 clips 530 1.9 min
+13:54:21 vc_knn speaker 54 / 120 clips 540 2.0 min
+13:54:25 vc_knn speaker 55 / 120 clips 550 2.1 min
+13:54:28 vc_knn speaker 56 / 120 clips 560 2.1 min
+13:54:31 vc_knn speaker 57 / 120 clips 570 2.2 min
+13:54:36 vc_knn speaker 58 / 120 clips 580 2.2 min
+13:54:42 vc_knn speaker 59 / 120 clips 590 2.3 min
+13:54:44 vc_knn speaker 60 / 120 clips 600 2.4 min
+13:54:46 vc_knn speaker 61 / 120 clips 610 2.4 min
+13:54:48 vc_knn speaker 62 / 120 clips 620 2.4 min
+13:54:50 vc_knn speaker 63 / 120 clips 630 2.5 min
+13:54:52 vc_knn speaker 64 / 120 clips 640 2.5 min
+13:54:55 vc_knn speaker 65 / 120 clips 650 2.6 min
+13:54:57 vc_knn speaker 66 / 120 clips 660 2.6 min
+13:54:59 vc_knn speaker 67 / 120 clips 670 2.6 min
+13:55:01 vc_knn speaker 68 / 120 clips 680 2.7 min
+13:55:03 vc_knn speaker 69 / 120 clips 690 2.7 min
+13:55:05 vc_knn speaker 70 / 120 clips 700 2.7 min
+13:55:08 vc_knn speaker 71 / 120 clips 710 2.8 min
+13:55:10 vc_knn speaker 72 / 120 clips 720 2.8 min
+13:55:12 vc_knn speaker 73 / 120 clips 730 2.8 min
+13:55:15 vc_knn speaker 74 / 120 clips 740 2.9 min
+13:55:17 vc_knn speaker 75 / 120 clips 750 2.9 min
+13:55:18 vc_knn speaker 76 / 120 clips 760 2.9 min
+13:55:21 vc_knn speaker 77 / 120 clips 770 3.0 min
+13:55:23 vc_knn speaker 78 / 120 clips 780 3.0 min
+13:55:25 vc_knn speaker 79 / 120 clips 790 3.1 min
+13:55:28 vc_knn speaker 80 / 120 clips 800 3.1 min
+13:55:30 vc_knn speaker 81 / 120 clips 810 3.1 min
+13:55:32 vc_knn speaker 82 / 120 clips 820 3.2 min
+13:55:34 vc_knn speaker 83 / 120 clips 830 3.2 min
+13:55:37 vc_knn speaker 84 / 120 clips 840 3.3 min
+13:55:39 vc_knn speaker 85 / 120 clips 850 3.3 min
+13:55:41 vc_knn speaker 86 / 120 clips 860 3.3 min
+13:55:43 vc_knn speaker 87 / 120 clips 870 3.4 min
+13:55:45 vc_knn speaker 88 / 120 clips 880 3.4 min
+13:55:47 vc_knn speaker 89 / 120 clips 890 3.4 min
+13:55:50 vc_knn speaker 90 / 120 clips 900 3.5 min
+13:55:52 vc_knn speaker 91 / 120 clips 910 3.5 min
+13:55:54 vc_knn speaker 92 / 120 clips 920 3.5 min
+13:55:56 vc_knn speaker 93 / 120 clips 930 3.6 min
+13:55:59 vc_knn speaker 94 / 120 clips 940 3.6 min
+13:56:01 vc_knn speaker 95 / 120 clips 950 3.7 min
+13:56:03 vc_knn speaker 96 / 120 clips 960 3.7 min
+13:56:06 vc_knn speaker 97 / 120 clips 970 3.7 min
+13:56:08 vc_knn speaker 98 / 120 clips 980 3.8 min
+13:56:10 vc_knn speaker 99 / 120 clips 990 3.8 min
+13:56:12 vc_knn speaker 100 / 120 clips 1000 3.8 min
+13:56:15 vc_knn speaker 101 / 120 clips 1010 3.9 min
+13:56:17 vc_knn speaker 102 / 120 clips 1020 3.9 min
+13:56:20 vc_knn speaker 103 / 120 clips 1030 4.0 min
+13:56:22 vc_knn speaker 104 / 120 clips 1040 4.0 min
+13:56:24 vc_knn speaker 105 / 120 clips 1050 4.0 min
+13:56:26 vc_knn speaker 106 / 120 clips 1060 4.1 min
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/drive/MyDrive/voice-biometrics-detection/vbd/spoof_gen.py", line 94, in <module>
+    main(sys.argv[1:] or ["vc_knn", "tts_mms_knn"])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/voice-biometrics-detection/vbd/spoof_gen.py", line 82, in main
+    y = convert(x, matching); sf.write(f"{out}/{f}", y, C.SR, subtype="PCM_16")
+                              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/soundfile.py", line 378, in write
+    f.write(data)
+    ~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/soundfile.py", line 1090, in write
+    assert written == len(data)
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -81,6 +81,41 @@ def operating_point(tr, target_far=0.008):
     return far, frr, per_fold, a
 
 
+def cohort_embeddings(enc, store, speakers, max_clips=8, seed=0, variants=("orig", "tel")):
+    """One mean embedding per (cohort speaker, channel variant). Cohort speakers come from the fine-tuning pool,
+    which is disjoint from FA-EVAL-120, so score normalisation uses no evaluation speaker."""
+    from . import augment as A
+    rng = np.random.default_rng(seed); idx = store.idx; out = []
+    for s in speakers:
+        r = rng.permutation(np.flatnonzero(idx.spk.values == s))[:max_clips]
+        w = [store.get(int(i)) for i in r]
+        for v in variants:
+            E = embed(enc, w if v == "orig" else [A.mulaw_8k(x) for x in w])
+            m = E.mean(0); out.append(m / np.linalg.norm(m))
+    return np.stack(out)
+
+
+def _top_stats(S, topn):
+    top = np.sort(S, axis=1)[:, -topn:]
+    return top.mean(1), top.std(1) + 1e-6
+
+
+def score_trials_asnorm(utt, emb, test_keys, cohort, topn=200):
+    """Adaptive symmetric score normalisation (AS-norm): each raw cosine is normalised by the statistics of the
+    enrolment template's and the test utterance's top-N scores against the cohort."""
+    rows = []
+    for fold, tests in test_keys.groupby("fold"):
+        tpl = templates(utt[(utt.fold == fold) & (utt.role == "enrol")], emb)
+        spks = sorted(tpl); T = np.stack([tpl[s] for s in spks])
+        E = np.stack([emb[k] for k in tests.key]); S = E @ T.T
+        mu_e, sd_e = _top_stats(T @ cohort.T, topn); mu_t, sd_t = _top_stats(E @ cohort.T, topn)
+        Sn = 0.5 * ((S - mu_e[None]) / sd_e[None] + (S - mu_t[:, None]) / sd_t[:, None])
+        for (r, sc) in zip(tests.itertuples(), Sn):
+            for s, v in zip(spks, sc):
+                rows.append((fold, s, r.spk, r.cond, r.key, int(s == r.spk), float(v)))
+    return pd.DataFrame(rows, columns=["fold", "model_spk", "test_spk", "cond", "key", "target", "score"])
+
+
 def full_report(tr, tag=None):
     """Add the pooled main15 condition, summarise EERs and both operating points; optionally save."""
     main = tr[tr.cond.isin(["clean", "noisy", "tel"])].assign(cond="main15")

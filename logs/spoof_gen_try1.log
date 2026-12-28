@@ -1,0 +1,62 @@
+13:47:36 pip packages installed
+13:47:56 extracted common voice train
+13:48:06 extracted common voice dev
+13:48:21 extracted common voice test
+13:48:47 extracted common voice other
+13:48:52 static ffmpeg ready
+13:48:52 BOOTSTRAP_DONE
+/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Downloading: "https://github.com/bshall/knn-vc/zipball/master" to /root/.cache/torch/hub/master.zip
+Downloading: "https://github.com/bshall/knn-vc/releases/download/v0.1/prematch_g_02500000.pt" to /root/.cache/torch/hub/checkpoints/prematch_g_02500000.pt
+  0%|          | 0.00/63.1M [00:00<?, ?B/s] 22%|██▏       | 13.6M/63.1M [00:00<00:00, 133MB/s] 64%|██████▍   | 40.4M/63.1M [00:00<00:00, 217MB/s]100%|██████████| 63.1M/63.1M [00:00<00:00, 237MB/s]
+Removing weight norm...
+[HiFiGAN] Generator loaded with 16,523,393 parameters.
+Downloading: "https://github.com/bshall/knn-vc/releases/download/v0.1/WavLM-Large.pt" to /root/.cache/torch/hub/checkpoints/WavLM-Large.pt
+  0%|          | 0.00/1.18G [00:00<?, ?B/s]  1%|          | 13.5M/1.18G [00:00<00:09, 135MB/s]  2%|▏         | 26.5M/1.18G [00:00<00:09, 126MB/s]  4%|▍         | 47.9M/1.18G [00:00<00:07, 169MB/s]  6%|▌         | 67.6M/1.18G [00:00<00:06, 183MB/s]  8%|▊         | 95.0M/1.18G [00:00<00:05, 220MB/s] 10%|▉         | 116M/1.18G [00:00<00:05, 213MB/s]  12%|█▏        | 138M/1.18G [00:00<00:05, 219MB/s] 13%|█▎        | 160M/1.18G [00:00<00:05, 185MB/s] 15%|█▍        | 179M/1.18G [00:00<00:05, 187MB/s] 16%|█▋        | 198M/1.18G [00:01<00:06, 157MB/s] 18%|█▊        | 214M/1.18G [00:01<00:06, 158MB/s] 19%|█▉        | 230M/1.18G [00:01<00:06, 160MB/s] 20%|██        | 245M/1.18G [00:01<00:06, 153MB/s] 22%|██▏       | 260M/1.18G [00:01<00:06, 146MB/s] 23%|██▎       | 277M/1.18G [00:01<00:06, 152MB/s] 24%|██▍       | 292M/1.18G [00:01<00:06, 149MB/s] 26%|██▌       | 313M/1.18G [00:01<00:05, 170MB/s] 28%|██▊       | 337M/1.18G [00:02<00:04, 193MB/s] 30%|██▉       | 356M/1.18G [00:02<00:04, 194MB/s] 31%|███       | 375M/1.18G [00:02<00:04, 193MB/s] 33%|███▎      | 401M/1.18G [00:02<00:03, 216MB/s] 35%|███▌      | 422M/1.18G [00:02<00:04, 195MB/s] 37%|███▋      | 444M/1.18G [00:02<00:03, 204MB/s] 39%|███▊      | 464M/1.18G [00:02<00:03, 203MB/s] 40%|████      | 486M/1.18G [00:02<00:03, 207MB/s] 42%|████▏     | 506M/1.18G [00:02<00:03, 196MB/s] 44%|████▍     | 527M/1.18G [00:03<00:03, 204MB/s] 46%|████▌     | 556M/1.18G [00:03<00:02, 233MB/s] 48%|████▊     | 579M/1.18G [00:03<00:03, 190MB/s] 50%|████▉     | 601M/1.18G [00:03<00:03, 200MB/s] 52%|█████▏    | 621M/1.18G [00:03<00:03, 200MB/s] 53%|█████▎    | 641M/1.18G [00:03<00:03, 164MB/s] 55%|█████▍    | 659M/1.18G [00:03<00:03, 170MB/s] 57%|█████▋    | 686M/1.18G [00:03<00:02, 197MB/s] 59%|█████▉    | 711M/1.18G [00:03<00:02, 214MB/s] 61%|██████    | 733M/1.18G [00:04<00:02, 204MB/s] 63%|██████▎   | 756M/1.18G [00:04<00:02, 216MB/s] 65%|██████▍   | 782M/1.18G [00:04<00:01, 232MB/s] 67%|██████▋   | 805M/1.18G [00:06<00:10, 41.0MB/s] 68%|██████▊   | 821M/1.18G [00:07<00:16, 23.6MB/s] 70%|██████▉   | 839M/1.18G [00:07<00:12, 30.7MB/s] 71%|███████▏  | 859M/1.18G [00:08<00:08, 41.1MB/s] 73%|███████▎  | 880M/1.18G [00:08<00:06, 54.4MB/s] 75%|███████▍  | 898M/1.18G [00:08<00:04, 67.7MB/s] 76%|███████▌  | 915M/1.18G [00:08<00:03, 79.6MB/s] 77%|███████▋  | 931M/1.18G [00:08<00:03, 89.0MB/s] 79%|███████▊  | 947M/1.18G [00:08<00:02, 97.6MB/s] 80%|███████▉  | 962M/1.18G [00:08<00:02, 110MB/s]  82%|████████▏ | 983M/1.18G [00:08<00:01, 132MB/s] 84%|████████▎ | 0.98G/1.18G [00:08<00:01, 161MB/s] 85%|████████▌ | 1.00G/1.18G [00:09<00:03, 57.8MB/s] 86%|████████▋ | 1.02G/1.18G [00:10<00:02, 57.5MB/s] 89%|████████▊ | 1.04G/1.18G [00:10<00:01, 84.0MB/s] 90%|█████████ | 1.06G/1.18G [00:10<00:01, 102MB/s]  92%|█████████▏| 1.08G/1.18G [00:10<00:00, 115MB/s] 93%|█████████▎| 1.10G/1.18G [00:10<00:00, 125MB/s] 95%|█████████▍| 1.11G/1.18G [00:10<00:00, 140MB/s] 96%|█████████▋| 1.13G/1.18G [00:10<00:00, 145MB/s] 98%|█████████▊| 1.15G/1.18G [00:10<00:00, 156MB/s]100%|█████████▉| 1.17G/1.18G [00:10<00:00, 182MB/s]100%|██████████| 1.18G/1.18G [00:10<00:00, 116MB/s]
+WavLM-Large loaded with 315,453,120 parameters.
+13:49:30 knn-vc loaded on cuda
+/usr/local/lib/python3.13/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/762 [00:00<?, ?it/s]Loading weights:  85%|████████▌ | 650/762 [00:00<00:00, 6495.59it/s]Loading weights: 100%|██████████| 762/762 [00:00<00:00, 6602.16it/s]
+13:50:03 mms loaded
+13:50:14 vc_knn speaker 1 / 120 clips 10 0.2 min
+13:50:17 vc_knn speaker 2 / 120 clips 20 0.2 min
+13:50:19 vc_knn speaker 3 / 120 clips 30 0.3 min
+13:50:21 vc_knn speaker 4 / 120 clips 40 0.3 min
+13:50:23 vc_knn speaker 5 / 120 clips 50 0.3 min
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/drive/MyDrive/voice-biometrics-detection/vbd/spoof_gen.py", line 85, in <module>
+    main(sys.argv[1:] or ["vc_knn", "tts_mms_knn"])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/voice-biometrics-detection/vbd/spoof_gen.py", line 66, in main
+    with torch.no_grad(): matching = knn.get_matching_set(ref_paths)
+                                     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/root/.cache/torch/hub/bshall_knn-vc_master/matcher.py", line 66, in get_matching_set
+    feats.append(self.get_features(p, weights=self.weighting if weights is None else weights, vad_trigger_level=vad_trigger_level))
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/root/.cache/torch/hub/bshall_knn-vc_master/matcher.py", line 106, in get_features
+    waveform_reversed_front_trim = transform(waveform_reversed)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torchaudio/transforms/_transforms.py", line 1601, in forward
+    return F.vad(
+           ~~~~~^
+        waveform=waveform,
+        ^^^^^^^^^^^^^^^^^^
+    ...<16 lines>...
+        lp_lifter_freq=self.lp_lifter_freq,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torchaudio/functional/filtering.py", line 1634, in vad
+    waveform = waveform.view(-1, shape[-1])
+RuntimeError: cannot reshape tensor of 0 elements into shape [-1, 0] because the unspecified dimension size -1 can be any value and is ambiguous

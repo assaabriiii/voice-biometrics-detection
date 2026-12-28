@@ -1,0 +1,65 @@
+{"event": "prep", "msg": "bona fide test conditions 5400", "t": "15:56:02"}
+{"event": "prep", "msg": "clips 7019 {'bonafide': 3419, 'replay': 1200, 'vc': 1200, 'tts': 1200}", "t": "15:56:06"}
+{"event": "prep", "msg": "codec copy amr_nb", "t": "15:56:10"}
+{"event": "prep", "msg": "codec copy gsm_fr", "t": "15:56:15"}
+{"event": "init", "rot": 0, "val_eer": 29.756944444444443, "n_train": 3476, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_replay", "hold": "replay", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5}, "t": "15:56:23"}
+{"event": "epoch", "rot": 0, "epoch": 0, "loss": 0.7693203052988759, "val_eer": 5.590277777777779, "sec": 16, "t": "15:56:39"}
+{"event": "epoch", "rot": 0, "epoch": 1, "loss": 0.3615360155149742, "val_eer": 2.5000000000000013, "sec": 15, "t": "15:56:55"}
+{"event": "epoch", "rot": 0, "epoch": 2, "loss": 0.2944960221648216, "val_eer": 5.833333333333334, "sec": 16, "t": "15:57:10"}
+{"event": "epoch", "rot": 0, "epoch": 3, "loss": 0.28972539526444896, "val_eer": 2.256944444444446, "sec": 15, "t": "15:57:25"}
+{"event": "epoch", "rot": 0, "epoch": 4, "loss": 0.23083318604363334, "val_eer": 0.8333333333333317, "sec": 16, "t": "15:57:41"}
+{"event": "epoch", "rot": 0, "epoch": 5, "loss": 0.2147310352711766, "val_eer": 1.9097222222222245, "sec": 15, "t": "15:57:56"}
+{"event": "epoch", "rot": 0, "epoch": 6, "loss": 0.2100086555712753, "val_eer": 2.15277777777778, "sec": 15, "t": "15:58:11"}
+{"event": "epoch", "rot": 0, "epoch": 7, "loss": 0.2076999142214104, "val_eer": 2.15277777777778, "sec": 16, "t": "15:58:27"}
+{"event": "epoch", "rot": 0, "epoch": 8, "loss": 0.21552849091865398, "val_eer": 2.256944444444446, "sec": 15, "t": "15:58:42"}
+{"event": "epoch", "rot": 0, "epoch": 9, "loss": 0.20486096182355173, "val_eer": 2.15277777777778, "sec": 15, "t": "15:58:58"}
+{"event": "rot_done", "rot": 0, "best_epoch": 4, "val_eer": 0.8333333333333317, "thr": -0.131103515625, "t": "15:59:01"}
+{"event": "init", "rot": 1, "val_eer": 36.90972222222222, "n_train": 3495, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_replay", "hold": "replay", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5}, "t": "15:59:03"}
+{"event": "epoch", "rot": 1, "epoch": 0, "loss": 0.7651046028843632, "val_eer": 5.000000000000003, "sec": 15, "t": "15:59:18"}
+{"event": "epoch", "rot": 1, "epoch": 1, "loss": 0.35591536236030086, "val_eer": 5.000000000000003, "sec": 16, "t": "15:59:34"}
+{"event": "epoch", "rot": 1, "epoch": 2, "loss": 0.2965565392816508, "val_eer": 4.4097222222222205, "sec": 15, "t": "15:59:50"}
+{"event": "epoch", "rot": 1, "epoch": 3, "loss": 0.25997251161822565, "val_eer": 2.5000000000000013, "sec": 16, "t": "16:00:05"}
+{"event": "epoch", "rot": 1, "epoch": 4, "loss": 0.24767223924950318, "val_eer": 2.15277777777778, "sec": 16, "t": "16:00:22"}
+{"event": "epoch", "rot": 1, "epoch": 5, "loss": 0.24418438060416114, "val_eer": 1.9097222222222245, "sec": 16, "t": "16:00:38"}
+{"event": "epoch", "rot": 1, "epoch": 6, "loss": 0.22294653234658418, "val_eer": 2.15277777777778, "sec": 16, "t": "16:00:54"}
+{"event": "epoch", "rot": 1, "epoch": 7, "loss": 0.20134144469543738, "val_eer": 1.4236111111111085, "sec": 16, "t": "16:01:10"}
+{"event": "epoch", "rot": 1, "epoch": 8, "loss": 0.2030243430700567, "val_eer": 1.4236111111111085, "sec": 16, "t": "16:01:25"}
+{"event": "epoch", "rot": 1, "epoch": 9, "loss": 0.19936305105134292, "val_eer": 1.4236111111111085, "sec": 16, "t": "16:01:41"}
+{"event": "rot_done", "rot": 1, "best_epoch": 7, "val_eer": 1.4236111111111085, "thr": -1.3818359375, "t": "16:01:44"}
+{"event": "init", "rot": 2, "val_eer": 28.576388888888886, "n_train": 3520, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_replay", "hold": "replay", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5}, "t": "16:01:46"}
+{"event": "epoch", "rot": 2, "epoch": 0, "loss": 0.7135510276664387, "val_eer": 9.756944444444443, "sec": 16, "t": "16:02:02"}
+{"event": "epoch", "rot": 2, "epoch": 1, "loss": 0.36225108152086083, "val_eer": 6.666666666666665, "sec": 16, "t": "16:02:18"}
+{"event": "epoch", "rot": 2, "epoch": 2, "loss": 0.29327115714550017, "val_eer": 5.000000000000003, "sec": 15, "t": "16:02:33"}
+{"event": "epoch", "rot": 2, "epoch": 3, "loss": 0.2555396554144946, "val_eer": 3.0902777777777777, "sec": 16, "t": "16:02:49"}
+{"event": "epoch", "rot": 2, "epoch": 4, "loss": 0.2240472526712851, "val_eer": 4.4097222222222205, "sec": 15, "t": "16:03:04"}
+{"event": "epoch", "rot": 2, "epoch": 5, "loss": 0.21722509982911023, "val_eer": 4.4097222222222205, "sec": 15, "t": "16:03:19"}
+{"event": "epoch", "rot": 2, "epoch": 6, "loss": 0.20528133755380457, "val_eer": 3.576388888888888, "sec": 15, "t": "16:03:34"}
+{"event": "epoch", "rot": 2, "epoch": 7, "loss": 0.2038889983838255, "val_eer": 4.4097222222222205, "sec": 16, "t": "16:03:50"}
+{"event": "epoch", "rot": 2, "epoch": 8, "loss": 0.2003704943440177, "val_eer": 3.92361111111111, "sec": 15, "t": "16:04:05"}
+{"event": "epoch", "rot": 2, "epoch": 9, "loss": 0.1999705412171104, "val_eer": 3.92361111111111, "sec": 16, "t": "16:04:21"}
+{"event": "rot_done", "rot": 2, "best_epoch": 3, "val_eer": 3.0902777777777777, "thr": -1.9248046875, "t": "16:04:25"}
+{"event": "init", "rot": 3, "val_eer": 29.166666666666664, "n_train": 3485, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_replay", "hold": "replay", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5}, "t": "16:04:26"}
+{"event": "epoch", "rot": 3, "epoch": 0, "loss": 0.7591368291113112, "val_eer": 8.09027777777778, "sec": 15, "t": "16:04:42"}
+{"event": "epoch", "rot": 3, "epoch": 1, "loss": 0.33676575869321823, "val_eer": 3.0902777777777777, "sec": 15, "t": "16:04:57"}
+{"event": "epoch", "rot": 3, "epoch": 2, "loss": 0.28797927029706816, "val_eer": 3.92361111111111, "sec": 15, "t": "16:05:11"}
+{"event": "epoch", "rot": 3, "epoch": 3, "loss": 0.26507527188018515, "val_eer": 4.166666666666664, "sec": 15, "t": "16:05:26"}
+{"event": "epoch", "rot": 3, "epoch": 4, "loss": 0.22840131350137569, "val_eer": 2.5000000000000013, "sec": 15, "t": "16:05:41"}
+{"event": "epoch", "rot": 3, "epoch": 5, "loss": 0.22336916639297097, "val_eer": 2.5000000000000013, "sec": 15, "t": "16:05:57"}
+{"event": "epoch", "rot": 3, "epoch": 6, "loss": 0.22138297254288639, "val_eer": 1.9097222222222245, "sec": 15, "t": "16:06:11"}
+{"event": "epoch", "rot": 3, "epoch": 7, "loss": 0.2138032971156968, "val_eer": 1.9097222222222245, "sec": 17, "t": "16:06:28"}
+{"event": "epoch", "rot": 3, "epoch": 8, "loss": 0.189930387393192, "val_eer": 2.15277777777778, "sec": 15, "t": "16:06:43"}
+{"event": "epoch", "rot": 3, "epoch": 9, "loss": 0.1947317265526012, "val_eer": 1.6666666666666692, "sec": 15, "t": "16:06:59"}
+{"event": "rot_done", "rot": 3, "best_epoch": 9, "val_eer": 1.6666666666666692, "thr": -0.790771484375, "t": "16:07:02"}
+{"event": "init", "rot": 4, "val_eer": 27.256944444444443, "n_train": 3481, "args": {"model": "lcnn", "tag": "lcnn_e10_loao_replay", "hold": "replay", "epochs": 10, "bs": 64, "lr": 0.0003, "p_noise": 0.5}, "t": "16:07:04"}
+{"event": "epoch", "rot": 4, "epoch": 0, "loss": 0.8048417915900549, "val_eer": 3.92361111111111, "sec": 17, "t": "16:07:21"}
+{"event": "epoch", "rot": 4, "epoch": 1, "loss": 0.36289157111335685, "val_eer": 4.513888888888887, "sec": 16, "t": "16:07:37"}
+{"event": "epoch", "rot": 4, "epoch": 2, "loss": 0.3218613015832724, "val_eer": 1.1805555555555534, "sec": 16, "t": "16:07:53"}
+{"event": "epoch", "rot": 4, "epoch": 3, "loss": 0.28178491940100986, "val_eer": 1.4236111111111085, "sec": 23, "t": "16:08:17"}
+{"event": "epoch", "rot": 4, "epoch": 4, "loss": 0.2308165355137101, "val_eer": 1.076388888888887, "sec": 22, "t": "16:08:39"}
+{"event": "epoch", "rot": 4, "epoch": 5, "loss": 0.2468299798115536, "val_eer": 1.076388888888887, "sec": 24, "t": "16:09:02"}
+{"event": "epoch", "rot": 4, "epoch": 6, "loss": 0.23529633990040533, "val_eer": 1.6666666666666692, "sec": 26, "t": "16:09:29"}
+{"event": "epoch", "rot": 4, "epoch": 7, "loss": 0.21513131812766748, "val_eer": 1.076388888888887, "sec": 49, "t": "16:10:20"}
+{"event": "epoch", "rot": 4, "epoch": 8, "loss": 0.20579818318839427, "val_eer": 1.1805555555555534, "sec": 40, "t": "16:11:05"}
+{"event": "epoch", "rot": 4, "epoch": 9, "loss": 0.1951148369246059, "val_eer": 1.1805555555555534, "sec": 44, "t": "16:11:54"}
+{"event": "rot_done", "rot": 4, "best_epoch": 4, "val_eer": 1.076388888888887, "thr": -1.51513671875, "t": "16:11:59"}
+{"event": "done", "t": "16:12:05"}

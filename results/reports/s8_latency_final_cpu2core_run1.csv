@@ -1,0 +1,2 @@
+n,cpu_threads,model_load_s,p50_ms,p95_ms,mean_ms,max_ms,share_under_2s,accept_rate_genuine,accept_rate_impostor,accept_rate_spoof
+200,2,1.9,1670.7895230001668,3431.235004449899,1793.7746157450147,4675.754634999976,0.6,0.8208955223880597,0.0,0.06060606060606061
